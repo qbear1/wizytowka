@@ -69,3 +69,47 @@ h2 {
   padding-bottom: 8px;
   margin-bottom: 15px;
 }
+
+h3 {
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+section ul {
+    margin-left: 20px;
+}
+
+section li {
+    margin-bottom: 6px;
+}
+
+/* Wyróżnienie ciekawostki/cytatu */
+aside {
+    background-color: #eff6ff;
+    border-left: 5px solid #3b82f6;
+    font-style: italic;
+}
+
+/* Stopka */
+footer {
+    background-color: #1e293b;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 40px;
+}
+
+footer h2 {
+    color: #ffffff;
+    border-bottom: none;
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
